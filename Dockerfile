@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/aspnet:8.0.26@sha256:f88c77644f4c480a62d3b46dc74db8d5472a24e282df8b1e56195c689d35a6db
+FROM mcr.microsoft.com/dotnet/aspnet:8.0.28@sha256:0d39437fd3b598b2fd91f4d27118948b6ca1694ab90f90fef256504f822528fc
 # using the 8.0.17 tag so far
 # Install necessary packages
 WORKDIR /app
